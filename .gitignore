@@ -1,0 +1,19 @@
+﻿# Python
+__pycache__/
+*.pyc
+
+# Env / Secrets
+.env
+*.env
+
+# VS Code
+.vscode/
+
+# Docker & local
+*.log
+pgdata/
+data/
+
+# OS junk
+.DS_Store
+Thumbs.db

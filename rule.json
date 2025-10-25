@@ -1,0 +1,6 @@
+﻿{
+  "name": "mimikatz-proc",
+  "enabled": true,
+  "severity": "high",
+  "condition_expr": "'mimikatz' in process.lower()"
+}

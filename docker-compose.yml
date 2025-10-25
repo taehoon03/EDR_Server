@@ -1,0 +1,25 @@
+﻿services:
+  db:
+    image: postgres:16
+    container_name: edr_db
+    environment:
+      POSTGRES_USER: edr
+      POSTGRES_PASSWORD: edr
+      POSTGRES_DB: edr
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+
+  api:
+    build: .
+    container_name: edr_api
+    env_file: .env
+    depends_on:
+      - db
+    ports:
+      - "8000:8000"
+
+volumes:
+  pgdata:
