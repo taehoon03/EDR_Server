@@ -1,0 +1,12 @@
+﻿{
+  "events": [
+    {
+      "agent_hostname": "test-host",
+      "agent_os": "Windows",
+      "event_type": "process",
+      "severity": "low",
+      "user": "SYSTEM",
+      "process": "notepad.exe"
+    }
+  ]
+}

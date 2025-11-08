@@ -43,4 +43,4 @@ class Alert(Base):
     rule_id = Column(Integer, ForeignKey("rules.id"))
     severity = Column(String(16))
     detected_at = Column(DateTime, server_default=func.now())
-    message = C
+    message = Column(Text)
